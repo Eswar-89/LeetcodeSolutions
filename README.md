@@ -265,6 +265,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 3871 | Count Commas in Range II                                    | [Java](3001-4000/3871_Count_Commas_in_Range_II.java)                                    |
 | 3875 | Construct Uniform Parity Array I                            | [Java](3001-4000/3875_Construct_Uniform_Parity_Array_I.java)                            |
 | 3876 | Construct Uniform Parity Array II                           | [Java](3001-4000/3876_Construct_Uniform_Parity_Array_II.java)                           |
+| 3899 | Angles of a Triangle                                        | [Java](3001-4000/3899_Angles_of_a_Triangle.java)                                        |
 | 3903 | Smallest Stable Index I                                     | [Java](3001-4000/3903_Smallest_Stable_Index_I.java)                                     |
 | 3904 | Smallest Stable Index II                                    | [Java](3001-4000/3904_Smallest_Stable_Index_II.java)                                    |
 | 3963 | Create Grid With Exactly One Path                           | [Java](3001-4000/3963_Create_Grid_With_Exactly_One_Path.java)                           |
