@@ -61,6 +61,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 526 | Beautiful Arrangement                                   | [Java](0001-1000/526_Beautiful_Arrangement.java)                                  |
 | 628 | Maximum Product of Three Numbers                        | [Java](0001-1000/628_Maximum_Product_of_Three_Numbers.java)                       |
 | 678 | Valid Parenthesis String                                | [Java](0001-1000/678_Valid_Parenthesis_String.java)                               |
+| 700 | Search in a Binary Search Tree                          | [Java](0001-1000/700_Search_in_a_Binary_Search_Tree.java)                         |
 | 788 | Rotated Digits                                          | [Java](0001-1000/788_Rotated_Digits.java)                                         |
 | 796 | Rotate String                                           | [Java](0001-1000/796_Rotate_String.java)                                          |
 | 835 | Image Overlap                                           | [Java](0001-1000/835_Image_Overlap.java)                                          |
