@@ -54,6 +54,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 160 | Intersection of Two Linked Lists                        | [Java](0001-1000/160_Intersection_of_Two_Linked_Lists.java)                       |
 | 168 | Excel Sheet Column Title                                | [Java](0001-1000/168_Excel_Sheet_Column_Title.java)                               |
 | 190 | Reverse Bits                                            | [Java](0001-1000/190_Reverse_Bits.java)                                           |
+| 191 | Number of 1 Bits                                        | [Java](0001-1000/191_Number_of_1_Bits.java)                                       |
 | 396 | Rotate Function                                         | [Java](0001-1000/396_Rotate_Function.java)                                        |
 | 453 | Minimum Moves to Equal Array Elements                   | [Java](0001-1000/453_Minimum_Moves_to_Equal_Array_Elements.java)                  |
 | 462 | Minimum Moves to Equal Array Elements II                | [Java](0001-1000/462_Minimum_Moves_to_Equal_Array_Elements_II.java)               |
