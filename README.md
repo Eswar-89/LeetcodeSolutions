@@ -55,6 +55,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 168 | Excel Sheet Column Title                                | [Java](0001-1000/168_Excel_Sheet_Column_Title.java)                               |
 | 190 | Reverse Bits                                            | [Java](0001-1000/190_Reverse_Bits.java)                                           |
 | 191 | Number of 1 Bits                                        | [Java](0001-1000/191_Number_of_1_Bits.java)                                       |
+| 205 | Isomorphic Strings                                      | [Java](0001-1000/205_Isomorphic_Strings.java)                                     |
 | 367 | Valid Perfect Square                                    | [Java](0001-1000/367_Valid_Perfect_Square.java)                                   |
 | 396 | Rotate Function                                         | [Java](0001-1000/396_Rotate_Function.java)                                        |
 | 453 | Minimum Moves to Equal Array Elements                   | [Java](0001-1000/453_Minimum_Moves_to_Equal_Array_Elements.java)                  |
