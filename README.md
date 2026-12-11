@@ -278,6 +278,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 3903 | Smallest Stable Index I                                     | [Java](3001-4000/3903_Smallest_Stable_Index_I.java)                                     |
 | 3904 | Smallest Stable Index II                                    | [Java](3001-4000/3904_Smallest_Stable_Index_II.java)                                    |
 | 3963 | Create Grid With Exactly One Path                           | [Java](3001-4000/3963_Create_Grid_With_Exactly_One_Path.java)                           |
+| 3983 | Subsequence After One Replacement                           | [Java](3001-4000/3983_Subsequence_After_One_Replacement.java)                           |
 
 [🔼 Back to Top](#leetcode-solutions-number-wise)
 
