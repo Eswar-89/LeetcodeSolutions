@@ -126,6 +126,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 1807 | Evaluate the Bracket Pairs of a String                        | [Java](1001-2000/1807_Evaluate_the_Bracket_Pairs_of_a_String.java)                        |
 | 1833 | Maximum Ice Cream Bars                                        | [Java](1001-2000/1833_Maximum_Ice_Cream_Bars.java)                                        |
 | 1840 | Maximum Building Height                                       | [Java](1001-2000/1840_Maximum_Building_Height.java)                                       |
+| 1844 | Replace All Digits with Characters                            | [Java](1001-2000/1844_Replace_All_Digits_with_Character.java)                             |
 | 1846 | Maximum Element After Decreasing and Rearranging              | [Java](1001-2000/1846_Maximum_Element_After_Decreasing_and_Rearranging.java)              |
 | 1861 | Rotating the Box                                              | [Java](1001-2000/1861_Rotating_the_Box.java)                                              |
 | 1864 | Minimum Number of Swaps to Make the Binary String Alternating | [Java](1001-2000/1864_Minimum_Number_of_Swaps_to_Make_the_Binary_String_Alternating.java) |
