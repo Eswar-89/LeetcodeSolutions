@@ -205,6 +205,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | [Java](3001-4000/3105_Longest_Strictly_Increasing_or_Strictly_Decreasing_Subarray.java) |
 | 3120 | Count the Number of Special Characters I                    | [Java](3001-4000/3120_Count_the_Number_of_Special_Characters_I.java)                    |
 | 3121 | Count the Number of Special Characters II                   | [Java](3001-4000/3121_Count_the_Number_of_Special_Characters_II.java)                   |
+| 3142 | Check if Grid Satisfies Conditions                          | [Java](3001-4000/3142_Check_if_Grid_Satisfies_Condition.java)                           |
 | 3159 | Find Occurrences of an Element in an Array                  | [Java](3001-4000/3159_Find_Occurrences_of_an-Element_in_an_Array.java)                  |
 | 3161 | Block Placement Queries                                     | [Java](3001-4000/3161_Block_Placement_Queries.java)                                     |
 | 3225 | Maximum Score From Grid Operations                          | [Java](3001-4000/3225_Maximum_Score_From_Grid_Operations.java)                          |
