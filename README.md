@@ -163,6 +163,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 2243 | Calculate Digit Sum of a String                                      | [Java](2001-3000/2243_Calculate_Digit_Sum_of_a_String.java)                                      |
 | 2256 | Minimum Average Difference                                           | [Java](2001-3000/2256_Minimum_Average_Difference.java)                                           |
 | 2265 | Count Nodes Equal to Average of Subtree                              | [Java](2001-3000/2265_Count_Nodes_Equal_to_Average_of_Subtree.java)                              |
+| 2327 | Number of People Aware of a Secret                                   | [Java](2001-3000/2327_Number_of_People_Aware_of_a_Secret.java)                                   |
 | 2452 | Words Within Two Edits of Dictionary                                 | [Java](2001-3000/2452_Words_Within_Two_Edits_of_Dictionary.java)                                 |
 | 2472 | Maximum Number of Non-overlapping Palindrome Substrings              | [Java](2001-3000/2472_Maximum_Number_of_Non_overlapping_Palindrome_Substrings.java)              |
 | 2492 | Minimum Score of a Path Between Two Cities                           | [Java](2001-3000/2492_Minimum_Score_of_a_Path_Between_Two_Cities.java)                           |
