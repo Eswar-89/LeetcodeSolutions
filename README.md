@@ -135,6 +135,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 1872 | Stone Game VIII                                               | [Java](1001-2000/1872_Stone_Game_VIII.java)                                               |
 | 1914 | Cyclically Rotating a Grid                                    | [Java](1001-2000/1914_Cyclically_Rotating_a_Grid.java)                                    |
 | 1927 | Sum Game                                                      | [Java](1001-2000/1927_Sum_Game.java)                                                      |
+| 1961 | Check If String Is a Prefix of Array                          | [Java](1001-2000/1961_Check_If_String_Is_a_Prefix_of_Array.java)                          |
 | 1967 | Number of Strings That Appear as Substrings in Word           | [Java](1001-2000/1967_Number_of_Strings_That_Appear_as_Substrings_in_Word.java)           |
 | 1979 | Find Greatest Common Divisor of Array                         | [Java](1001-2000/1979_Find_Greatest_Common_Divisor_of_Array.java)                         |
 
