@@ -183,6 +183,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 2778 | Sum of Squares of Special Elements                                   | [Java](2001-3000/2778_Sum_of_Squares_of_Special_Elements.java)                                   |
 | 2784 | Check if Array is Good                                               | [Java](2001-3000/2784_Check_if_Array_is_Good.java)                                               |
 | 2812 | Find the Safest Path in a Grid                                       | [Java](2001-3000/2812_Find_the_Safest_Path_in_a_Grid.java)                                       |
+| 2828 | Check if a String Is an Acronym of Words                             | [Java](2001-3000/2828_Check_if_a_String_Is_an_Acronym_of_Words.java)                             |
 | 2833 | Furthest Point From Origin                                           | [Java](2001-3000/2833_Furthest_Point_From_Origin.java)                                           |
 | 2904 | Shortest and Lexicographically Smallest Beautiful String             | [Java](2001-3000/2904_Shortest_and_Lexicographically_Smallest_Beautiful_String.java)             |
 | 2913 | Subarrays Distinct Element Sum of Squares I                          | [Java](2001-3000/2913_Subarrays_Distinct_Element_Sum_of-Squares_I.java)                          |
