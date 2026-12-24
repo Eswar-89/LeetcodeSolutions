@@ -56,6 +56,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 190 | Reverse Bits                                            | [Java](0001-1000/190_Reverse_Bits.java)                                           |
 | 191 | Number of 1 Bits                                        | [Java](0001-1000/191_Number_of_1_Bits.java)                                       |
 | 205 | Isomorphic Strings                                      | [Java](0001-1000/205_Isomorphic_Strings.java)                                     |
+| 319 | Bulb Switcher                                           | [Java](0001-1000/319_Bulb_Switcher.java)                                          |
 | 367 | Valid Perfect Square                                    | [Java](0001-1000/367_Valid_Perfect_Square.java)                                   |
 | 396 | Rotate Function                                         | [Java](0001-1000/396_Rotate_Function.java)                                        |
 | 453 | Minimum Moves to Equal Array Elements                   | [Java](0001-1000/453_Minimum_Moves_to_Equal_Array_Elements.java)                  |
