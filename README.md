@@ -153,6 +153,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | ---- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | 2029 | Stone Game IX                                                        | [Java](2001-3000/2029_Stone_Game_IX.java)                                                        |
 | 2033 | Minimum Operations to Make a Uni-Value Grid                          | [Java](2001-3000/2033_Minimum_Operations_to_Make_a_UniValue_Grid.java)                           |
+| 2053 | Kth Distinct String in an Array                                      | [Java](2001-3000/2053_Kth_Distinct_String_in_an_Array.java)                                      |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | [Java](2001-3000/2058_Find_the_Minimum_and_Maximum_Number_of_Nodes_Between_Critical_Points.java) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters                  | [Java](2001-3000/2086_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.java)                  |
 | 2089 | Find Target Indices After Sorting Array                              | [Java](2001-3000/2089_Find_Target_Indices_After_Sorting_Array.java)                              |
