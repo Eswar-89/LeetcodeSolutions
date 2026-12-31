@@ -128,6 +128,7 @@ This repository contains my solutions to LeetCode problems, organized **by probl
 | 1727 | Largest Submatrix With Rearrangements                         | [Java](1001-2000/1727_Largest_Submatrix_With_Rearrangements.java)                         |
 | 1732 | Find the Highest Altitude                                     | [Java](1001-2000/1732_Find_the_Highest_Altitude.java)                                     |
 | 1752 | Check if Array Is Sorted and Rotated                          | [Java](1001-2000/1752_Check_Array_Is_Sorted_and_Rotated.java)                             |
+| 1791 | Find Center of Star Graph                                     | [Java](1001-2000/1791_Find_Center_of_Star_Graph.java)                                     |
 | 1807 | Evaluate the Bracket Pairs of a String                        | [Java](1001-2000/1807_Evaluate_the_Bracket_Pairs_of_a_String.java)                        |
 | 1833 | Maximum Ice Cream Bars                                        | [Java](1001-2000/1833_Maximum_Ice_Cream_Bars.java)                                        |
 | 1840 | Maximum Building Height                                       | [Java](1001-2000/1840_Maximum_Building_Height.java)                                       |
